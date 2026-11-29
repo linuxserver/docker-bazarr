@@ -401,4 +401,4 @@ zipp                           3.23.0                 python
 zipp                           4.1.2                  python                       
 zix-libs                       0.6.2-r0               apk                          
 zlib                           1.4-r0                 apk                          
-zstd-libs                      1.5.7-r2               apk                          
+zstd-libs                      1.6.0-r1               apk                          
