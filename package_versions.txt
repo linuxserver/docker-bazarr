@@ -155,6 +155,7 @@ jinja2                         3.1.6                  python
 jq                             1.8.2-r0               apk                          
 js2py                          0.74                   python                       
 json-c                         0.18-r1                apk                          
+json-repair                    0.64.9                 python                       
 json-tricks                    3.17.3                 python                       
 jsonschema                     4.17.3                 python                       
 knowit                         0.7.1                  python                       
