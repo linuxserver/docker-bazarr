@@ -248,7 +248,7 @@ more-itertools                 10.8.0                 python
 mpdecimal                      4.0.1-r0               apk                          
 mpg123-libs                    1.33.3-r0              apk                          
 msgpack                        1.2.3                  python                       
-musl                           1.2.5-r24              apk                          
+musl                           1.2.5-r25              apk                          
 musl-utils                     1.2.5-r24              apk                          
 ncurses-terminfo-base          6.5_p20251123-r0       apk                          
 netcat-openbsd                 1.234.1-r0             apk                          
